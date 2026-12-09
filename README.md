@@ -2,6 +2,8 @@
 
 This Python project processes semester attendance and assessment spreadsheets, calculates subject-wise percentages, flags students below the attendance threshold, and exports review-ready Excel reports.
 
+**Project completion:** March 2026
+
 ## Features
 
 - Accepts CSV or Excel input
