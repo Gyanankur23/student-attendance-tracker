@@ -19,6 +19,6 @@ def test_percentages_and_flags():
 
 def test_subject_summary():
     summary = summarize_by_subject(clean_attendance(sample_data()))
-    mathematics = summary[summary["subject"] == "Mathematics"].iloc[0]
+    mathematics =summary[summary["subject"] == "Mathematics"].iloc[0]
     assert mathematics["students"] == 2
     assert mathematics["flagged_students"] == 1
